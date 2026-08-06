@@ -17,7 +17,7 @@ deterministic JavaScript algorithms ported from the original Python engine in
 `backend/`.
 
 Access the link at:
-rohindacoder23.github.io/crispr-guide-designer/
+rohindacoder23.github.io/crispr-guide-designer/ 
 
 ---
 
